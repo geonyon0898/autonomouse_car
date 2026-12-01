@@ -19,9 +19,9 @@ The figure uses the six X/Y column pairs and the plotted row range (4–4770) fr
 
 | Kp | Kd = 0 | Kd = 0.01 |
 | --- | --- | --- |
-| 0.5 | [gp17_kp05.xlsx](data/trials/gp17_kp05.xlsx) | [gp17_kp05_kd001.csv.xlsx](data/trials/gp17_kp05_kd001.csv.xlsx) |
-| 1.2 | [gp17_kp12.csv.xlsx](data/trials/gp17_kp12.csv.xlsx) | [gp17_kp12_kd001.xlsx](data/trials/gp17_kp12_kd001.xlsx) |
-| 2 | [gp17_kp2.xlsx](data/trials/gp17_kp2.xlsx) | [gp17_kp2_kd001.xlsx](data/trials/gp17_kp2_kd001.xlsx) |
+| 0.5 | [kp05.xlsx](data/trials/gp17_kp05.xlsx) | [kp05_kd001.csv.xlsx](data/trials/gp17_kp05_kd001.csv.xlsx) |
+| 1.2 | [kp12.csv.xlsx](data/trials/gp17_kp12.csv.xlsx) | [kp12_kd001.xlsx](data/trials/gp17_kp12_kd001.xlsx) |
+| 2 | [kp2.xlsx](data/trials/gp17_kp2.xlsx) | [kp2_kd001.xlsx](data/trials/gp17_kp2_kd001.xlsx) |
 
 The individual Vicon workbooks contain translation (`TX`, `TY`, `TZ`) in millimetres and rotation (`RX`, `RY`, `RZ`) in radians. The [plot template](data/analysis/Plot_Template0.xlsx) illustrates the coordinate frame, target line, and foam wall layout.
 
